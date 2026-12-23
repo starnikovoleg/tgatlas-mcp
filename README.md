@@ -2,6 +2,8 @@
 
 # tgatlas-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-starnikovoleg-tgatlas-mcp-c79d21fb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-starnikovoleg-tgatlas-mcp-c79d21fb)
+
 MCP server for public Telegram channels. Gives an agent a channel's real
 profile — subscribers, description, creation date, verification and scam
 flags, how often it posts — and the channels Telegram itself considers
